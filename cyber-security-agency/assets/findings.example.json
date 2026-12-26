@@ -1,0 +1,20 @@
+{
+  "client": "Example Ltd",
+  "engagement_id": "ENG-0001",
+  "dates": "January 2027",
+  "summary": "One example finding.",
+  "not_tested": "Mobile apps and internal network.",
+  "findings": [
+    {
+      "title": "Missing authorization check",
+      "severity": "High",
+      "status": "confirmed",
+      "affected": "app.example.com /api/orders",
+      "description": "Example only.",
+      "impact": "A user can read another user's order.",
+      "evidence": "Reproduced with two test accounts.",
+      "fix": "Check ownership on the server.",
+      "verify": "Repeat with two test accounts; expect 403."
+    }
+  ]
+}

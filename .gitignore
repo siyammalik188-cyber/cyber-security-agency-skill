@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+# client data must never be committed
+jobs/
+scope.json
+findings.json
+audit.jsonl
+evidence/
+report.md
+.env

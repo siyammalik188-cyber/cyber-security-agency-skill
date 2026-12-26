@@ -1,0 +1,50 @@
+{
+  "client": "Example Ltd",
+  "engagement_id": "ENG-0001",
+  "authorization_ref": "REPLACE-with-signed-document-reference",
+  "approved_by": "REPLACE-name-and-role",
+  "starts": "2027-01-01T00:00:00+00:00",
+  "ends": "2027-01-31T23:59:59+00:00",
+  "in_scope": [
+    "app.example.com",
+    "*.staging.example.com",
+    "192.0.2.0/24"
+  ],
+  "out_of_scope": [
+    "192.0.2.10",
+    "payments.staging.example.com"
+  ],
+  "allowed_actions": [
+    "passive-recon",
+    "port-scan",
+    "web-test",
+    "tls-check",
+    "code-review",
+    "auth-test",
+    "phishing-simulation"
+  ],
+  "testing_hours": {
+    "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+    ],
+    "from": "09:00",
+    "to": "18:00",
+    "utc_offset": "+00:00"
+  },
+  "approvals": [
+    {
+      "action": "auth-test",
+      "targets": [
+        "app.example.com"
+      ],
+      "approved_by": "REPLACE-name-and-role",
+      "reference": "REPLACE-ticket",
+      "starts": "2027-01-11T00:00:00+00:00",
+      "ends": "2027-01-15T23:59:59+00:00"
+    }
+  ]
+}
